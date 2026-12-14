@@ -278,4 +278,6 @@ dev/check.sh                             # all checks (see below)
 
 ## License
 
-[Apache-2.0](LICENSE)
+Tak Bot is licensed under the [MIT License](LICENSE).
+
+Code inherited from [DS-Bot](https://github.com/Fei2411/DS-Bot) remains subject to [Apache-2.0](licenses/Apache-2.0.txt). The [Taskflow components](src/host/taskflow/LICENSE) retain their own MIT notice.

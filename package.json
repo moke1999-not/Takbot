@@ -20,7 +20,7 @@
     "url": "git+https://github.com/Fei2411/DS-Bot.git",
     "directory": "ds-bot"
   },
-  "license": "Apache-2.0",
+  "license": "MIT",
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -47,6 +47,7 @@
     "cordis.patch.yml",
     "README.md",
     "LICENSE",
+    "licenses/Apache-2.0.txt",
     "src/client/",
     "scripts/build-client.mjs"
   ],
